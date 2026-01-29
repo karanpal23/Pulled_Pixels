@@ -1,0 +1,45 @@
+<div class="container">
+    <div class="section-title">
+        <h2 class="bubble-title">Featured Projects</h2>
+        <p>Explore our latest creative work that helped brands achieve their goals</p>
+    </div>
+
+    <div class="project-filters">
+        <button *ngFor="let filter of filters" (click)="setActiveFilter(filter)"
+            [class.active]="activeFilter === filter" class="filter-btn">
+            {{ filter | titlecase }}
+        </button>
+    </div>
+
+    <div class="grid grid-3">
+        <div *ngFor="let project of filteredProjects" class="project-card fade-in">
+            <div class="project-image" [style.background]="getProjectColor(project.category)">
+                <div class="project-overlay">
+                    <a [routerLink]="['/project', project.id]" class="project-link">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <span class="project-category">{{ project.category | titlecase }}</span>
+                <h3>{{ project.title }}</h3>
+                <p>{{ project.description }}</p>
+
+                <div class="project-meta">
+                    <span class="project-client">{{ project.client }}</span>
+                    <span class="project-year">{{ project.year }}</span>
+                </div>
+
+                <div class="project-services">
+                    <span *ngFor="let service of project.services" class="service-tag">
+                        {{ service }}
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,29 @@
+<div class="container">
+    <div class="section-title">
+        <h2 class="bubble-title">Our Creative Services</h2>
+        <p>Comprehensive creative solutions to bring your vision to life</p>
+    </div>
+
+    <div class="grid grid-3">
+        <div *ngFor="let service of services" class="service-card fade-in">
+            <div class="service-icon">{{ service.icon }}</div>
+            <h3>{{ service.title }}</h3>
+            <p>{{ service.description }}</p>
+
+            <ul class="service-features">
+                <li *ngFor="let feature of service.features">
+                    <svg class="feature-check" viewBox="0 0 24 24">
+                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                    </svg>
+                    {{ feature }}
+                </li>
+            </ul>
+
+            <div *ngIf="service.priceRange" class="service-price">
+                {{ service.priceRange }}
+            </div>
+
+            <a href="#contact" class="service-btn">Get Started</a>
+        </div>
+    </div>
+</div>

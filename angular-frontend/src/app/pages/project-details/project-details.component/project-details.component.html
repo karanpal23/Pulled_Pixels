@@ -1,0 +1,113 @@
+<div class="project-details" *ngIf="project">
+    <!-- Hero Section -->
+    <div class="project-hero" [style.background]="getProjectColor(project.category)">
+        <div class="container">
+            <div class="project-hero-content">
+                <a routerLink="/" class="back-btn">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z" />
+                    </svg>
+                    Back to Portfolio
+                </a>
+
+                <div class="project-meta">
+                    <span class="project-category">{{ project.category | titlecase }}</span>
+                    <span class="project-year">{{ project.year }}</span>
+                </div>
+
+                <h1>{{ project.title }}</h1>
+                <p class="project-client">Client: {{ project.client }}</p>
+
+                <div class="project-tags">
+                    <span *ngFor="let service of project.services" class="tag">
+                        {{ service }}
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Content Section -->
+    <div class="container">
+        <div class="project-content">
+            <div class="project-description">
+                <h2>Project Overview</h2>
+                <p>{{ project.description }}</p>
+
+                <div class="project-highlights">
+                    <h3>Key Highlights</h3>
+                    <ul>
+                        <li *ngFor="let service of project.services">
+                            {{ service }} implementation
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <div class="info-card">
+                    <h3>Project Details</h3>
+                    <div class="info-item">
+                        <span class="info-label">Category:</span>
+                        <span class="info-value">{{ project.category | titlecase }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Client:</span>
+                        <span class="info-value">{{ project.client }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Year:</span>
+                        <span class="info-value">{{ project.year }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Services:</span>
+                        <span class="info-value">{{ project.services.join(', ') }}</span>
+                    </div>
+                </div>
+
+                <a href="#contact" class="btn" style="width: 100%; margin-top: 20px;">
+                    Start Similar Project
+                </a>
+            </div>
+        </div>
+
+        <!-- Image Gallery -->
+        <div *ngIf="project.images && project.images.length > 0" class="project-gallery">
+            <h2>Project Gallery</h2>
+            <div class="gallery-grid">
+                <div *ngFor="let image of project.images" class="gallery-item">
+                    <div class="gallery-image" [style.background]="getProjectColor(project.category)"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Video Section -->
+        <div *ngIf="project.videoUrl" class="project-video">
+            <h2>Project Video</h2>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <div class="play-button">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M8,5.14V19.14L19,12.14L8,5.14Z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="project-navigation">
+            <a routerLink="/" class="btn btn-outline">
+                View All Projects
+            </a>
+            <a href="#contact" class="btn">
+                Start Your Project
+            </a>
+        </div>
+    </div>
+</div>
+
+<div *ngIf="!project" class="loading">
+    <div class="spinner"></div>
+    <p>Loading project details...</p>
+</div>

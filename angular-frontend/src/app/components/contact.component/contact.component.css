@@ -1,0 +1,431 @@
+ .contact-container {
+     display: grid;
+     grid-template-columns: 1fr 1.5fr;
+     gap: 30px;
+     margin-bottom: 80px;
+ }
+
+ .contact-info {
+     display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap: 20px;
+ }
+
+ .info-card {
+     background: rgb(219, 218, 218);
+
+    /* background: rgba(255, 255, 255, 0.12); */
+        backdrop-filter: blur(2px);
+        -webkit-backdrop-filter: blur(10px);
+    
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        box-shadow:
+            0 0 0 1px rgba(255, 255, 255, 0.08),
+            0 12px 30px rgba(0, 0, 0, 0.35);
+     padding: 25px;
+     border-radius: var(--border-radius);
+     /* box-shadow: var(--shadow); */
+     text-align: center;
+     transition: var(--transition);
+     /* border: 1px solid var(--border-color); */
+ }
+
+ .info-card:hover {
+     transform: translateY(-5px);
+     box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+ }
+
+ .info-icon {
+     width: 60px;
+     height: 60px;
+     background: var(--gradient-primary);
+     border-radius: 50%;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     margin: 0 auto 20px;
+ }
+
+ .info-icon svg {
+     width: 30px;
+     height: 30px;
+     fill: white;
+ }
+
+ .info-card h3 {
+     margin-bottom: 10px;
+     font-size: 1.2rem;
+ }
+
+ .info-card p {
+     margin: 5px 0;
+     font-size: 0.95rem;
+     color: var(--text-light);
+ }
+
+ .contact-form-container {
+     /* background: white; */
+     padding: 40px;
+     border-radius: var(--border-radius);
+     /* box-shadow: var(--shadow); */
+     /* border: 1px solid var(--border-color); */
+
+
+        background: rgb(219, 218, 218);
+        
+            /* background: rgba(255, 255, 255, 0.12); */
+            backdrop-filter: blur(2px);
+            -webkit-backdrop-filter: blur(10px);
+        
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            box-shadow:
+                0 0 0 1px rgba(255, 255, 255, 0.08),
+                0 12px 30px rgba(0, 0, 0, 0.35);
+ }
+
+ .form-header {
+     margin-bottom: 30px;
+     text-align: center;
+ }
+
+ .form-header h3 {
+     color: var(--dark-color);
+     margin-bottom: 1%;
+ }
+
+ .form-header p {
+     color: var(--text-light);
+ }
+
+ .contact-form {
+     display: flex;
+     flex-direction: column;
+     gap: 5px;
+ }
+
+ .form-row {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 1%;
+ }
+
+ .form-group {
+     display: flex;
+     flex-direction: column;
+ }
+
+ label {
+     margin-bottom: 8px;
+     font-weight: 500;
+     color: var(--dark-color);
+ }
+
+ input,
+ select,
+ textarea {
+     padding: 6px 8px;
+     border: 2px solid var(--border-color);
+     border-radius: 8px;
+     font-family: inherit;
+     font-size: 1rem;
+     transition: var(--transition);
+     /* background: white; */
+     background: rgb(233, 231, 231);
+        
+            
+ }
+
+ input:focus,
+ select:focus,
+ textarea:focus {
+     outline: none;
+     border-color: var(--primary-color);
+     box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.1);
+ }
+
+ input.invalid,
+ select.invalid,
+ textarea.invalid {
+     border-color: #ff4757;
+ }
+
+ input.invalid:focus,
+ select.invalid:focus,
+ textarea.invalid:focus {
+     box-shadow: 0 0 0 3px rgba(255, 71, 87, 0.1);
+ }
+
+ .error-message {
+     color: #ff4757;
+     font-size: 0.85rem;
+     margin-top: 5px;
+ }
+
+ .budget-options {
+     display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap: 10px;
+ }
+
+ .budget-option {
+     display: flex;
+     align-items: center;
+     gap: 8px;
+     padding: 12px;
+     border: 2px solid var(--border-color);
+     border-radius: 8px;
+     cursor: pointer;
+     transition: var(--transition);
+ }
+
+ .budget-option:hover {
+     border-color: var(--primary-color);
+     background: rgba(108, 99, 255, 0.05);
+ }
+
+ .budget-option input[type="radio"] {
+     margin: 0;
+     width: 18px;
+     height: 18px;
+ }
+
+ .budget-label {
+     font-size: 0.95rem;
+     color: var(--text-color);
+ }
+
+ .checkbox-label {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     cursor: pointer;
+     font-size: 0.95rem;
+     color: var(--text-light);
+ }
+
+ .checkbox-label input[type="checkbox"] {
+     margin: 0;
+     width: 18px;
+     height: 18px;
+ }
+
+ .form-actions {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     margin-top: 10px;
+ }
+
+ .form-actions .btn {
+     min-width: 200px;
+ }
+
+ .form-actions .btn:disabled {
+     opacity: 0.7;
+     cursor: not-allowed;
+ }
+
+ .form-note {
+     font-size: 0.85rem;
+     color: var(--text-light);
+ }
+
+ .success-message,
+ .error-message {
+     padding: 20px;
+     border-radius: 8px;
+     display: flex;
+     align-items: flex-start;
+     gap: 15px;
+     margin-top: 20px;
+     animation: fadeIn 0.3s ease;
+ }
+
+ .success-message {
+     background: #d4edda;
+     border: 1px solid #c3e6cb;
+     color: #155724;
+ }
+
+ .error-message {
+     background: #f8d7da;
+     border: 1px solid #f5c6cb;
+     color: #721c24;
+ }
+
+ .success-message svg,
+ .error-message svg {
+     width: 24px;
+     height: 24px;
+     flex-shrink: 0;
+     margin-top: 3px;
+ }
+
+ .success-message h4,
+ .error-message h4 {
+     margin-bottom: 5px;
+     font-size: 1.1rem;
+ }
+
+ .success-message p,
+ .error-message p {
+     margin: 0;
+     font-size: 0.95rem;
+ }
+
+ .spinner {
+     display: inline-block;
+     width: 20px;
+     height: 20px;
+     border: 2px solid rgba(255, 255, 255, 0.3);
+     border-radius: 50%;
+     border-top-color: white;
+     animation: spin 1s ease-in-out infinite;
+ }
+
+ @keyframes spin {
+     to {
+         transform: rotate(360deg);
+     }
+ }
+
+ /* FAQ Section */
+ .faq-section {
+     margin-top: 80px;
+ }
+
+ .faq-section h2 {
+     text-align: center;
+     margin-bottom: 50px;
+ }
+
+ .faq-grid {
+     max-width: 800px;
+     margin: 0 auto;
+ }
+
+ .faq-item {
+     background: white;
+     border-radius: var(--border-radius);
+     margin-bottom: 15px;
+     overflow: hidden;
+     box-shadow: var(--shadow);
+     border: 1px solid var(--border-color);
+     cursor: pointer;
+     transition: var(--transition);
+ }
+
+ .faq-item:hover {
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+ }
+
+ .faq-question {
+     padding: 25px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ .faq-question h3 {
+     margin: 0;
+     font-size: 1.1rem;
+     color: var(--dark-color);
+ }
+
+ .faq-question svg {
+     width: 24px;
+     height: 24px;
+     fill: var(--primary-color);
+     transition: var(--transition);
+ }
+
+ .faq-question svg.rotated {
+     transform: rotate(180deg);
+ }
+
+ .faq-answer {
+     padding: 0 25px 25px;
+     border-top: 1px solid var(--border-color);
+     animation: slideDown 0.3s ease;
+ }
+
+ .faq-answer p {
+     margin: 0;
+     line-height: 1.6;
+ }
+
+ @keyframes slideDown {
+     from {
+         opacity: 0;
+         transform: translateY(-10px);
+     }
+
+     to {
+         opacity: 1;
+         transform: translateY(0);
+     }
+ }
+
+ /* Responsive Design */
+ @media (max-width: 992px) {
+     .contact-container {
+         grid-template-columns: 1fr;
+         gap: 40px;
+     }
+
+     .contact-info {
+         grid-template-columns: repeat(2, 1fr);
+     }
+
+     .form-row {
+         grid-template-columns: 1fr;
+         gap: 25px;
+     }
+ }
+
+ @media (max-width: 768px) {
+     .contact-info {
+         grid-template-columns: 1fr;
+     }
+
+     .contact-form-container {
+         padding: 30px 20px;
+     }
+
+     .budget-options {
+         grid-template-columns: 1fr;
+     }
+
+     .form-actions {
+         flex-direction: column;
+         gap: 15px;
+         align-items: stretch;
+     }
+
+     .form-actions .btn {
+         width: 100%;
+     }
+
+     .faq-question {
+         padding: 20px;
+     }
+
+     .faq-question h3 {
+         font-size: 1rem;
+         padding-right: 30px;
+     }
+ }
+
+ @media (max-width: 480px) {
+     .info-card {
+         padding: 20px;
+     }
+
+     .faq-question {
+         padding: 15px;
+     }
+
+     .faq-answer {
+         padding: 0 15px 15px;
+     }
+ }

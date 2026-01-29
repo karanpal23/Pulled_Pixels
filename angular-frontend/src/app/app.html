@@ -1,0 +1,114 @@
+<!-- Header
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-sm border-b">
+  <nav class="container mx-auto px-6 py-4">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <div class="w-10 h-10 bg-gradient-to-r from-purple-600 to-pink-600 rounded-lg"></div>
+        <span class="text-2xl font-bold text-gray-900">CreativeVisuals</span>
+      </div>
+
+      <div class="hidden md:flex space-x-8">
+        <a routerLink="/" class="text-gray-700 hover:text-purple-600 transition-colors">Home</a>
+        <a routerLink="#services" class="text-gray-700 hover:text-purple-600 transition-colors">Services</a>
+        <a routerLink="#portfolio" class="text-gray-700 hover:text-purple-600 transition-colors">Portfolio</a>
+        <a routerLink="#about" class="text-gray-700 hover:text-purple-600 transition-colors">About</a>
+        <a routerLink="#contact" class="text-gray-700 hover:text-purple-600 transition-colors">Contact</a>
+      </div>
+
+      <button
+        class="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 py-2 rounded-full hover:shadow-lg transition-shadow">
+        Start Project
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <app-hero></app-hero>
+
+  <section id="services" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Services</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Professional creative services that transform your vision into
+          reality</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        @for (service of services; track service.id) {
+        <app-service-card [service]="service"></app-service-card>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="py-20">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-gray-900 mb-4">Featured Projects</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">See how we've helped brands tell their stories</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        @for (project of featuredProjects; track project.id) {
+        <app-project-card [project]="project"></app-project-card>
+        }
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-gray-900 text-white py-12">
+  <div class="container mx-auto px-6">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div>
+        <div class="flex items-center space-x-2 mb-4">
+          <div class="w-10 h-10 bg-gradient-to-r from-purple-600 to-pink-600 rounded-lg"></div>
+          <span class="text-2xl font-bold">CreativeVisuals</span>
+        </div>
+        <p class="text-gray-400">Transforming ideas into visual masterpieces since 2015</p>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="#services" class="text-gray-400 hover:text-white">Services</a></li>
+          <li><a href="#portfolio" class="text-gray-400 hover:text-white">Portfolio</a></li>
+          <li><a href="#about" class="text-gray-400 hover:text-white">About Us</a></li>
+          <li><a href="#contact" class="text-gray-400 hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-4">Contact</h3>
+        <ul class="space-y-2 text-gray-400">
+          <li>hello@creativevisuals.com</li>
+          <li>+1 (555) 123-4567</li>
+          <li>123 Creative Street, Studio City</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+        <div class="flex space-x-4">
+          <a href="#" class="text-gray-400 hover:text-white">Instagram</a>
+          <a href="#" class="text-gray-400 hover:text-white">YouTube</a>
+          <a href="#" class="text-gray-400 hover:text-white">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500">
+      <p>&copy; 2024 CreativeVisuals. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<router-outlet></router-outlet> -->
+
+<app-header></app-header>
+<main class="app-content">
+  <router-outlet></router-outlet>
+</main>
+<app-footer></app-footer>
+<canvas #shapeCanvas id="shapeCanvas"></canvas>

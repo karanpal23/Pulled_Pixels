@@ -1,0 +1,64 @@
+<!-- <header class="header">
+                    <img class="logo-icon" src="assets/imgs/PulledPixelsLogo.svg" alt="PulledPixels Logo">
+                
+                <span class="logo-text" >PulledPixels</span>
+            </a>
+
+            <div class="nav-links" [class.active]="isMenuOpen">
+                <a routerLink="/" (click)="closeMenu()">Home</a>
+                <a href="#services" (click)="closeMenu()">Services</a>
+                <a href="#portfolio" (click)="closeMenu()">Portfolio</a>
+                <a href="#contact" (click)="closeMenu()">Contact</a>
+            </div>
+
+            <a href="#contact" class="btn btn-primary">Start Project</a>
+
+            <button class="menu-toggle" (click)="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </div>
+</header> -->
+
+<!-- header.component.html -->
+<header class="header" [class.scrolled]="isScrolled">
+    <div class="container">
+        <nav class="nav">
+            <a routerLink="/" class="logo" (click)="closeMenu()">
+                    <img class="logo-icon-container" src="assets/imgs/PulledPixelsLogo.svg" alt="PulledPixels Logo">
+                
+                <span class="logo-text">PulledPixels</span>
+            </a>
+
+            <div class="nav-links" [class.active]="isMenuOpen">
+                @for (item of navItems; track item.path) {
+                @if (item.fragment) {
+                <a [routerLink]="item.path" [fragment]="item.fragment" (click)="scrollToFragment(item.fragment)"
+                    class="nav-link">
+                    {{ item.label }}
+                </a>
+                } @else {
+                <a [routerLink]="item.path" (click)="closeMenu()" routerLinkActive="active" class="nav-link">
+                    {{ item.label }}
+                </a>
+                }
+                }
+            </div>
+
+            <!-- Call to Action Button -->
+            <a routerLink="/contact" class="btn btn-primary" (click)="closeMenu()">
+                Start Project
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" [class.active]="isMenuOpen" (click)="toggleMenu()"
+                aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </div>
+</header>

@@ -1,0 +1,96 @@
+{
+  "services": [
+    {
+      "id": "video-editing",
+      "title": "Professional Video Editing",
+      "description": "Transform your raw footage into cinematic masterpieces with our expert editing services. We handle everything from basic cuts to complex visual effects.",
+      "icon": "🎬",
+      "features": ["4K/8K Editing", "Color Grading", "Sound Design", "Motion Graphics", "VFX", "Multi-Format Delivery"],
+      "priceRange": "Starting at $299"
+    },
+    {
+      "id": "photo-editing",
+      "title": "Photo Editing & Retouching",
+      "description": "Perfect your images with our professional photo editing services. From basic corrections to advanced manipulation.",
+      "icon": "📷",
+      "features": ["Color Correction", "Background Removal", "Product Retouching", "Portrait Enhancement", "Batch Processing"],
+      "priceRange": "Starting at $49"
+    },
+    {
+      "id": "branding",
+      "title": "Brand Identity & Design",
+      "description": "Create a powerful brand identity that resonates with your audience and stands out in the market.",
+      "icon": "🎨",
+      "features": ["Logo Design", "Brand Guidelines", "Stationery Design", "Social Media Kit", "Brand Strategy"],
+      "priceRange": "Starting at $799"
+    },
+    {
+      "id": "billboard-videos",
+      "title": "Billboard & Digital Signage",
+      "description": "Create impactful content for digital billboards and signage that captures attention and delivers your message.",
+      "icon": "📺",
+      "features": ["Large Format Design", "Motion Graphics", "Loop Optimization", "Multiple Aspect Ratios", "Content Scheduling"],
+      "priceRange": "Starting at $499"
+    },
+    {
+      "id": "animation",
+      "title": "2D/3D Animation",
+      "description": "Bring your ideas to life with stunning animations that engage and inspire your audience.",
+      "icon": "✨",
+      "features": ["Character Animation", "Explainer Videos", "Motion Graphics", "3D Modeling", "Visual Effects"],
+      "priceRange": "Starting at $999"
+    },
+    {
+      "id": "social-media",
+      "title": "Social Media Content",
+      "description": "Create scroll-stopping content for all social media platforms that drives engagement and growth.",
+      "icon": "📱",
+      "features": ["Platform-Specific Content", "Reels/TikTok Videos", "Stories Content", "Carousel Posts", "Content Strategy"],
+      "priceRange": "Starting at $199/month"
+    }
+  ],
+  "projects": [
+    {
+      "id": "coca-cola-campaign",
+      "title": "Coca-Cola Summer Campaign",
+      "category": "video",
+      "description": "Complete video production for Coca-Cola's summer campaign featuring dynamic visuals and vibrant colors.",
+      "client": "Coca-Cola",
+      "year": 2024,
+      "thumbnail": "assets/images/projects/coke-thumb.jpg",
+      "images": ["assets/images/projects/coke-1.jpg", "assets/images/projects/coke-2.jpg"],
+      "videoUrl": "https://example.com/coke-video.mp4",
+      "services": ["Video Editing", "Color Grading", "Motion Graphics"],
+      "featured": true
+    },
+    {
+      "id": "nike-brand-refresh",
+      "title": "Nike Brand Refresh",
+      "category": "branding",
+      "description": "Complete brand identity refresh for Nike's new product line, including logo evolution and marketing materials.",
+      "client": "Nike",
+      "year": 2023,
+      "thumbnail": "assets/images/projects/nike-thumb.jpg",
+      "images": ["assets/images/projects/nike-1.jpg", "assets/images/projects/nike-2.jpg"],
+      "services": ["Branding", "Logo Design", "Marketing Materials"],
+      "featured": true
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Sarah Johnson",
+      "company": "PixelPerfect Studios",
+      "quote": "The video editing work was exceptional! Our campaign saw a 300% increase in engagement.",
+      "avatar": "assets/images/testimonials/sarah.jpg",
+      "rating": 5
+    }
+  ],
+  "team": [
+    {
+      "name": "Alex Chen",
+      "role": "Creative Director",
+      "bio": "10+ years in video production and creative direction",
+      "image": "assets/images/team/alex.jpg"
+    }
+  ]
+}
