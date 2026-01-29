@@ -1,0 +1,22 @@
+# =========================
+# Frontend (Node / Angular / React)
+# =========================
+angular-frontend/node_modules/
+angular-frontend/dist/
+angular-frontend/.angular/
+angular-frontend/.env
+
+# =========================
+# Backend (Spring Boot / Java)
+# =========================
+java-backend/src/main/resources/application.properties
+java-backend/src/main/resources/application-dev.properties
+java-backend/src/main/resources/application-prod.properties
+java-backend/src/main/resources/target/
+
+# =========================
+# Common
+# =========================
+.DS_Store
+*.log
+.env
